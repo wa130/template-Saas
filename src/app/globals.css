@@ -3,6 +3,7 @@
 :root {
   --background: rgba(240, 240, 255);
   --foreground: #171717;
+  --cta-btn-color: rgb(3, 8, 31);
 }
 
 @theme inline {

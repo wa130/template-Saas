@@ -1,7 +1,13 @@
 import {
-  ArrowRight
+  ArrowRight,
+  Check,
+  User,
+  Star
 } from 'lucide-react'
 
 export const Icons = {
-    ArrowRight: ArrowRight
+    ArrowRight: ArrowRight,
+    Check: Check,
+    User: User,
+    Star: Star
 }
