@@ -1,0 +1,45 @@
+.navbar {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(40, 40, 40, 0.16);
+  letter-spacing: 0.08rem;
+  font-family: var(--font-inter);
+
+}
+
+.navbar header {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.8rem 2rem;
+}
+
+.navbar header .main {
+  display: flex;
+  gap: 64px;
+  align-items: center;
+}
+
+.navbar header .main .menu {
+  display: flex;
+  gap: 32px;
+}
+
+header .main .logo h2 {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.text {
+  font-weight: 600;
+}
+
+.navbar header .sign-btn {
+  background: #111;
+  color: white;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 14px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
